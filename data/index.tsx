@@ -59,6 +59,61 @@ export const skillCategories: Array<SkillCategory> = [
 
 export const experiences: Experience[] = [
   {
+    title: "Junior Analyst, Solution Development",
+    company: "Avanade",
+    companyUrl: "https://www.avanade.com/",
+    location: "Kuala Lumpur, Malaysia",
+    type: "Full-time",
+    startDate: "2025-12-16",
+    endDate: "",
+    description:
+      "Developing enterprise React.js applications for a banking CRM modernisation project, integrating Microsoft Dynamics 365 CRM with multiple banking host systems and APIs.",
+    responsibilities: [
+      "Developed React.js enterprise applications using Redux for state management, supporting the migration of legacy Siebel CRM E-Service Request workflows to Microsoft Dynamics 365 CRM.",
+      "Developed digital E-Service Request modules for Debit Card Issuance, ATM Card Issuance, Account Linkage, Personal Internet Banking (PIB), PIN Reset, and Signature Update.",
+      "Integrated multiple banking host systems through APIs to retrieve customer, account, card, internet banking, and account restriction information, dynamically populate forms, and perform business validations.",
+      "Implemented data mapping and transformation between frontend forms and host API request/response payloads, ensuring accurate data exchange and transaction eligibility.",
+      "Integrated host APIs for Straight-Through Processing (STP), enabling automated execution of supported banking service requests and real-time status retrieval.",
+      "Integrated multiple host APIs within a single service request, implementing coordinated API execution, response handling, and error management to ensure reliable end-to-end workflow execution.",
+      "Built interactive e-forms with digital signature, fingerprint capture, camera integration, and OCR capabilities. Implemented PDF generation and printing using jsPDF, with TIFF image decoding and rendering using UTIF.",
+      "Implemented cross-context communication between React applications and Microsoft Dynamics 365 CRM, handling authentication, session management, and dynamic UI rendering.",
+      "Developed a three-level service grid (Service Name, Service Type, and Host Operation) with status roll-up and error aggregation, enabling users to identify failed operations and trigger manual fulfilment.",
+      "Implemented dynamic form rendering and data population based on service request types, customer information, account details, and backend configurations.",
+    ],
+    skills: [
+      "React.js",
+      "JavaScript",
+      "Redux",
+      "Microsoft Dynamics 365 CRM",
+      "REST APIs",
+      "API Integration",
+      "HTML",
+      "CSS",
+      "jsPDF",
+      "UTIF",
+      "Git",
+    ],
+    logo: "/images/companies/avanade.png",
+    projects: [
+      {
+        title: "Banking CRM Modernisation - Siebel CRM to Microsoft Dynamics 365 CRM Migration",
+        description:
+          "Contributed to a banking CRM modernisation project for UOB Bank, developing React.js-based E-Service Request applications integrated with Microsoft Dynamics 365 CRM to replace legacy Siebel CRM workflows. Developed digital banking service request modules, integrated multiple banking host systems through APIs, implemented Straight-Through Processing (STP), and built interactive e-forms with digital signature, fingerprint capture, camera OCR, PDF generation, and document processing capabilities.",
+        techStacks: [
+          "React.js",
+          "JavaScript",
+          "Redux",
+          "Microsoft Dynamics 365 CRM",
+          "REST APIs",
+          "HTML",
+          "CSS",
+          "jsPDF",
+          "UTIF",
+        ],
+      },
+    ],
+  },
+  {
     title: "Frontend Developer Intern",
     company: "Simpletruss Sdn Bhd",
     companyUrl: "https://www.simpletruss.com/",
